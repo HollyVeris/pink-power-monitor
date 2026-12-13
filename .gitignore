@@ -1,0 +1,10 @@
+# Track only reviewed source files. Exclude logs, settings, dumps and environments.
+*
+!/.gitignore
+!/README.md
+!/Start.cmd
+!/diagnose.py
+!/lamzu_probe.py
+!/launch.py
+!/pink_power.py
+!/tray.py
