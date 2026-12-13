@@ -1,5 +1,7 @@
 # Pink Power Monitor
 
+> I wanted to see the battery levels of my mouse and headset. And I wanted it pink. So I made this. 🎀
+
 Небольшая панель Windows 11 с двумя индикаторами заряда в области уведомлений.
 
 | Устройство | Источник показания |
